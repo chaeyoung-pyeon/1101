@@ -1,0 +1,24 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px; /* 이미지 사이 간격 */
+}
+
+.container img {
+  width: 32%; /* 기본: 3개 가로로 배치될 때 적당한 비율 */
+}
+
+/* 769px ~ 1024px: 2개씩 */
+@media (max-width: 1024px) {
+  .container img {
+    width: 48%;
+  }
+}
+
+/* 768px 이하: 세로로 1개씩 */
+@media (max-width: 768px) {
+  .container img {
+    width: 100%;
+  }
+}
